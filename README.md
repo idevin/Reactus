@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="Reactus header" width="100%"></p>
+
 # Reactus App Backend
 
 ## Development
